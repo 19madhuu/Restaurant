@@ -1,0 +1,248 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/*@media only screen and (max-width:480px){
+.img-container{
+    /* background-image: url(img/banner.jpg); */
+    /* background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    max-width: fit-content; */
+   /* width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: top;
+}
+}*/
+
+body{
+    background-color: #503C3C
+}
+
+.img-container img{
+    width: 100%;
+    height: 100%;
+}
+.navbar{
+    position: fixed;
+    z-index: 1;
+    margin-left: 40rem;
+    padding: 12px;
+    /* position: fixed; */
+    justify-content: flex-end;
+    overflow: hidden;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+.nav-list{
+    display: flex;
+    /* position: fixed; */
+}
+
+.nav-list li{
+    width: 50%;
+    list-style: none; 
+    /* padding: 12px;  */
+}
+
+.nav-list li a{
+    text-decoration: none;
+    float: none;
+    text-align: center;
+    padding: 12px 70px;
+    color: rgb(224, 192, 224);
+    font-weight: bolder;
+    font-size: 25px;
+    
+    
+}
+
+a:hover{
+    font-size: large;
+    background-color: rgb(73, 120, 122);
+    /* padding: 0px; */
+    border-width: 12%;
+    /* position: sticky; */
+    opacity: 1;
+}
+
+.bannerImg{
+    width: 100%;
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    align-items: center;
+    position: fixed;
+    /* opacity: 0.7; */
+    filter: blur(2px);    
+}
+
+
+
+/* Sign Up page styling */
+.signup{
+    font-weight: bold;
+    font-size: 2rem;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 24px;
+    color: white;
+    /* background-color: #fff; */
+    border: 1px solid #ccc;
+    background-color: rgba(0, 0, 0, 0.3);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+
+#ename, #pwd, #con{
+    background-color: rgb(192, 176, 176);
+    height: 1rem;
+    text-align: left;
+    border: none;
+    padding: 1rem;
+    font-size: large;
+    
+}
+
+
+.img-conatin{
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    background-color: red;
+}
+
+.hide{
+    display: none;
+}
+
+.signup-button, .login-button{
+    height: 2rem;
+    padding: 2px 20px;
+    font-size: 16px;
+    background-color: rgb(193, 220, 236);
+    border: none;
+    text-align: center;
+
+}
+.cancel{
+    color: white;
+    border: none;
+    font-size: medium;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+/* .cancel-btn:hover{
+    /* font-size: large; */
+    /* width: 5%; 
+} */
+.cancel a{
+    color: white;
+    text-decoration: none;
+}
+
+/* footer page styling */
+
+.foot-page{
+    position: relative;
+    bottom: 0;
+    
+    /* background-color: burlywood; */
+    z-index: 2;
+    background-color: rgb(183, 198, 226);
+    margin-top: 30%;
+    max-width: 100%;
+}
+
+.info-page{
+    color: rgb(26, 25, 25);
+    font-size: large;
+    font-weight: bolder;
+    margin-left: 5rem;
+    
+}
+h2{
+    text-align: left;
+    margin: 1rem;
+}
+.other-info{
+    padding-bottom: 2rem;
+    margin-left: 8rem;
+    position: fixed;
+}
+
+.contact{
+    float:inline-end;
+    margin: -15rem 22rem 19rem 0rem;
+    padding: 5rem 38rem;
+    
+}
+
+.res{
+    float:inline-end;
+    margin: -30rem 10rem 19rem 0rem;
+    padding: 0rem 38rem;
+}
+
+#content{
+    margin-top: 2rem;
+    width: auto;
+    text-align: center;
+}
+
+.first-image img{
+    width: 16rem;
+    height: 10rem;
+    margin: 1rem 2rem;
+    /* display: flex; */
+}
+.first-image p{
+    margin: 1rem 2rem 2rem 1rem;
+}
+
+#content-two{
+    margin-top: 2rem;
+    width: auto;
+    text-align: center;
+}
+
+.second-image img{
+    width: 16rem;
+    height: 10rem;
+    margin: 1rem 2rem;
+}
+
+
+/* Log in page styling */
+.log-image{
+    position: fixed; 
+}
+
+
+.log-in{
+    font-weight: bold;
+    font-size: 2rem;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    padding: 5px;
+    color: white;
+    border: 2px solid #ccc;
+    background-color: rgba(0, 0, 0, 0.3);
+    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.3);
+}
+
+
+
+#log-ename, #log-pwd{
+    background-color: rgb(192, 176, 176);
+    height: 0rem;
+    text-align: left;
+    border: none;
+    padding: 1rem;
+    font-size: large;
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Login Page</title>
+  </head>
+  <body>
+    <div class="log-image">
+      <div class="log-style">
+        <img src="img/log-bg.jpeg" alt="log-img" />
+      </div>
+    </div>
+    <div class="log-in">
+      <form method="post" onsubmit="return myfunction()">
+        <div class="cancel-btn">
+          <button
+            type="button"
+            class="cancel"
+            onclick="window.location.href='index.html'"
+          >
+            x
+          </button>
+        </div>
+        <div class="login">
+          <h1>Log In</h1>
+        </div>
+        <label for="log-ename">Email</label><br />
+        <input type="text" id="log-ename" /><br />
+        <label for="log-pwd">Password</label><br />
+        <input type="password" id="log-pwd" /><br />
+
+        <div class="submit">
+          <button type="submit" class="login-button">Log In</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
