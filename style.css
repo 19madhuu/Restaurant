@@ -187,10 +187,29 @@ h2{
 
 /* images */
 
+.adjust{
+    margin: 0rem 1rem;
+    display: grid;
+    grid-template-columns: auto auto auto;
+   
+}
+
+.western-food{
+    margin: 0rem 1rem;
+    display: grid;
+    grid-template-columns: auto auto auto;
+   
+}
+
 #content{
     margin-top: 2rem;
     width: auto;
     text-align: center;
+}
+
+#content h1{
+    color: antiquewhite;
+    font-style: italic;
 }
 
 
@@ -198,10 +217,12 @@ h2{
     width: 16rem;
     height: 10rem;
     margin: 1rem 2rem;
-    /* display: flex; */
+    
 }
 .first-image p{
-    margin: 1rem 2rem 2rem 1rem;
+    margin: 1rem 1rem 1rem 1rem;
+    font-size: large;
+    color: aliceblue;
 }
 
 #content-two{
@@ -210,10 +231,21 @@ h2{
     text-align: center;
 }
 
+#content-two h1{
+    color: antiquewhite;
+    font-style: italic;
+}
+
 .second-image img{
     width: 16rem;
     height: 10rem;
     margin: 1rem 2rem;
+}
+
+.second-image p{
+    margin: 1rem 1rem 1rem 1rem;
+    font-size: large;
+    color: aliceblue;
 }
 
 

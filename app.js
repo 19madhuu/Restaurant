@@ -6,6 +6,7 @@ sign.addEventListener("click", () => {
 });
 
 function closePopup (){
+    console.log("function is called");
     popup.classList.add("hide");
 }
 
@@ -22,10 +23,11 @@ if (val_name === "" || val_pass === "") {
 
 
 if(val_name === "admin" && val_pass === "123"){
-    console.log("flag");
+    // console.log("flag");
     // alert("Succesfully login");
-    console.log("hey");
-    return true;
+    window.location.href="../first.html";
+   
+    return false; 
 }
 else{
     console.log("flag");
