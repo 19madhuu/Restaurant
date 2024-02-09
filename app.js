@@ -23,17 +23,8 @@ if (val_name === "" || val_pass === "") {
 
 
 if(val_name === "admin" && val_pass === "123"){
-    // console.log("flag");
-<<<<<<< HEAD
-    // alert("Succesfully login");
-    window.location.href="../first.html";
-   
-    return false; 
-=======
-    alert("Succesfully login");
-    // console.log("hey");
-    return true;
->>>>>>> fbc6262b619b8c3a296cde5669031872306997aa
+    window.location.href="first.html";
+    return false;
 }
 else{
     console.log("flag");
