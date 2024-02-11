@@ -2,19 +2,6 @@
     margin: 0;
     padding: 0;
 }
-/*@media only screen and (max-width:480px){
-.img-container{
-    /* background-image: url(img/banner.jpg); */
-    /* background-repeat: no-repeat;
-    background-size: cover;
-    position: absolute;
-    max-width: fit-content; */
-   /* width: 100%;
-    height: 300px;
-    object-fit: cover;
-    object-position: top;
-}
-}*/
 
 body{
     background-color: #503C3C
@@ -32,7 +19,7 @@ body{
     /* position: fixed; */
     justify-content: flex-end;
     overflow: hidden;
-    background-color: rgba(0, 0, 0, 0.3);
+    background-color: rgba(0, 0, 0, 0.6);
 }
 
 .nav-list{
@@ -112,7 +99,6 @@ a:hover{
     width: 100%;
     height: 100%;
     align-items: center;
-    background-color: red;
 }
 
 .hide{
@@ -256,6 +242,11 @@ h2{
     position: fixed; 
 }
 
+.log-style img {
+    height: auto;
+    width: 100%;
+}
+
 
 .log-in{
     font-weight: bold;
@@ -281,3 +272,4 @@ h2{
     padding: 1rem;
     font-size: large;
 }
+
