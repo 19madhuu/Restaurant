@@ -62,10 +62,6 @@ a:hover{
 }
 
 .adjust2{
-    /* display: grid;
-    margin: 1rem 1rem;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); */
-    /* chatgpt*/
     display: grid;
     grid-template-columns: auto auto auto;
     grid-gap: 20px;
@@ -79,13 +75,24 @@ a:hover{
 
 .price2 {
     color: rgb(11, 11, 11);
-    margin: 1rem ;
+    /* margin: 1rem ; */
     text-align: center;
 }
 
 .first1-image img {
     width: 16rem;
     height: 10rem;
-    margin: 2rem 2rem;
+    margin: 1rem 2rem;
     border: 1px solid white;
+}
+
+.addCart{
+    background-color: brown;
+    border: none;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 12px 14px;
+    margin: 1rem;
 }
