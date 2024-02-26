@@ -5,171 +5,227 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="home_page.css" />
     <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
     <title>Skyline Restaurant</title>
   </head>
   <body>
-    <menu>
-      <nav class="navbar2">
-        <ul class="nav-list2">
-          <li><a href="#">Home</a></li>
-          <li><a href="#">Menu</a></li>
-          <li><a href="#">Dinning</a></li>
-          <li class="#"><a href="#">Add to Cart</a></li>
-        </ul>
-      </nav>
-      <div class="background-log-img">
-        <div class="style-img-afterlog">
-          <img src="img/thea bandra lead.webp" alt="image" />
-        </div>
-      </div>
-    </menu>
-
-    <div class="content-main">
-      <div class="bw-post">
-        <marquee
-          >The taste of our Indian culture and Western style food all are our
-          speciality.
-        </marquee>
-      </div>
-
-      <div class="adjust2">
-        <div class="first1-image">
-          <img src="content_img/hr.jpeg" alt="dishes" />
-          <div class="price2">
-            <p>
-              Haryana Thali
-              <br />
-              Price Rs. 150/-
-            </p>
-            <br>
-            <div class="addtoCart">
-              <button class="addCart">ADD TO CART</button>
-            </div>
+    <div class="container1">
+      <menu>
+        <nav class="navbar2">
+          <ul class="nav-list2">
+            <li>
+              <a href="#"><i class="fa fa-home" aria-hidden="true"></i> Home</a>
+            </li>
+            <li>
+              <a href="#"><i class="fa fa-bars" aria-hidden="true"></i> Menu</a>
+            </li>
+            <li>
+              <a href="#"
+                ><i class="fa fa-cutlery" aria-hidden="true"></i> Dinning</a
+              >
+            </li>
+            <li class="shopBtn">
+              <a href="#"
+                ><i class="fa fa-shopping-cart" aria-hidden="true"></i> Add to
+                Cart</a
+              >
+            </li>
+            <span class="quantity">0</span>
+          </ul>
+        </nav>
+        <div class="background-log-img">
+          <div class="style-img-afterlog">
+            <img src="img/thea bandra lead.webp" alt="image" />
           </div>
         </div>
+      </menu>
 
-        <div class="first1-image">
-          <img src="content_img/paratha.jpeg" alt="dishes" />
-          <div class="price2">
-            <p>
-              Aloo Paratha with Curd
-              <br />
-              Price Rs. 140/-
-            </p>
-            <br>
-            <div class="addtoCart">
-              <button class="addCart">ADD TO CART</button>
-            </div>
-          </div>
+      <div class="content-main">
+        <div class="bw-post">
+          <marquee
+            >The taste of our Indian culture and Western style food all are our
+            speciality.
+          </marquee>
         </div>
 
-        <div class="first1-image">
-          <img src="content_img/bajra-rotla.jpeg" alt="dishes" />
-          <div class="price2">
-            <p>
-              Bajra Roti
+        <div class="adjust2">
+          <div class="first1-image">
+            <img src="content_img/hr.jpeg" alt="dishes" />
+            <div class="price2">
+              <p>
+                Haryana Thali
+                <br />
+                Price Rs. 150/-
+              </p>
               <br />
-              Price Rs. 120/-
-            </p>
-            <br>
-            <div class="addtoCart">
-              <button class="addCart">ADD TO CART</button>
+              <div class="addtoCart">
+                <button
+                  class="addCart"
+                  onclick="addToCart('content_img/hr.jpeg', '150')"
+                >
+                  ADD TO CART
+                </button>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div class="first1-image">
-          <img src="content_img/biryani.jpeg" alt="dishes" />
-          <div class="price2">
-            <p>
-              Biryani
+          <div class="first1-image">
+            <img src="content_img/paratha.jpeg" alt="dishes" />
+            <div class="price2">
+              <p>
+                Aloo Paratha with Curd
+                <br />
+                Price Rs. 140/-
+              </p>
               <br />
-              Price Rs. 190/-
-            </p>
-            <br>
-            <div class="addtoCart">
-              <button class="addCart">ADD TO CART</button>
+              <div class="addtoCart">
+                <button class="addCart">ADD TO CART</button>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div class="first1-image">
-          <img src="content_img/dal_makhni.jpeg" alt="dishes" />
-          <div class="price2">
-            <p>
-              Dal Makhni
+          <div class="first1-image">
+            <img src="content_img/bajra-rotla.jpeg" alt="dishes" />
+            <div class="price2">
+              <p>
+                Bajra Roti
+                <br />
+                Price Rs. 120/-
+              </p>
               <br />
-              Price Rs. 180/-
-            </p>
-            <br>
-            <div class="addtoCart">
-              <button class="addCart">ADD TO CART</button>
+              <div class="addtoCart">
+                <button class="addCart">ADD TO CART</button>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div class="first1-image">
-          <img src="content_img/gujarati.jpeg" alt="dishes" />
-          <div class="price2">
-            <p>
-              Gujarati Thali
+          <div class="first1-image">
+            <img src="content_img/biryani.jpeg" alt="dishes" />
+            <div class="price2">
+              <p>
+                Biryani
+                <br />
+                Price Rs. 190/-
+              </p>
               <br />
-              Price Rs. 150/-
-            </p>
-            <br>
-            <div class="addtoCart">
-              <button class="addCart">ADD TO CART</button>
+              <div class="addtoCart">
+                <button class="addCart">ADD TO CART</button>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div class="first1-image">
-          <img src="content_img/lachha parattha.jpeg" alt="dishes" />
-          <div class="price2">
-            <p>
-              Lachha Paratha
+          <div class="first1-image">
+            <img src="content_img/dal_makhni.jpeg" alt="dishes" />
+            <div class="price2">
+              <p>
+                Dal Makhni
+                <br />
+                Price Rs. 180/-
+              </p>
               <br />
-              Price Rs. 160/-
-            </p>
-            <br>
-            <div class="addtoCart">
-              <button class="addCart">ADD TO CART</button>
+              <div class="addtoCart">
+                <button class="addCart">ADD TO CART</button>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div class="first1-image">
-          <img src="content_img/nawab.jpeg" alt="dishes" />
-          <div class="price2">
-            <p>
-              Nawab Biryani
+          <div class="first1-image">
+            <img src="content_img/gujarati.jpeg" alt="dishes" />
+            <div class="price2">
+              <p>
+                Gujarati Thali
+                <br />
+                Price Rs. 150/-
+              </p>
               <br />
-              Price Rs. 160/-
-            </p>
-            <br>
-            <div class="addtoCart">
-              <button class="addCart">ADD TO CART</button>
+              <div class="addtoCart">
+                <button class="addCart">ADD TO CART</button>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div class="first1-image">
-          <img src="content_img/south.webp" alt="dishes" />
-          <div class="price2">
-            <p>
-              South Dish
+          <div class="first1-image">
+            <img src="content_img/lachha parattha.jpeg" alt="dishes" />
+            <div class="price2">
+              <p>
+                Lachha Paratha
+                <br />
+                Price Rs. 160/-
+              </p>
               <br />
-              Price Rs. 170/-
-            </p>
-            <br>
-            <div class="addtoCart">
-              <button class="addCart">ADD TO CART</button>
+              <div class="addtoCart">
+                <button class="addCart">ADD TO CART</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="first1-image">
+            <img src="content_img/nawab.jpeg" alt="dishes" />
+            <div class="price2">
+              <p>
+                Nawab Biryani
+                <br />
+                Price Rs. 160/-
+              </p>
+              <br />
+              <div class="addtoCart">
+                <button class="addCart">ADD TO CART</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="first1-image">
+            <img src="content_img/south.webp" alt="dishes" />
+            <div class="price2">
+              <p>
+                South Dish
+                <br />
+                Price Rs. 170/-
+              </p>
+              <br />
+              <div class="addtoCart">
+                <button class="addCart">ADD TO CART</button>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </div>
+    <div class="container1"> 
 
-    <!-- <script src="app.js"></script> -->
+      <div class="cartTab">
+        <h1>Shopping Cart</h1>
+        <div class="listCart">
+          <!--<div class="items"> -->
+            <div class="image">
+              <img src="content_img/hr.jpeg" alt=" " />
+            </div>
+            <div class="name">NAME</div>
+            <div class="totalprice">Rs. 150/-</div>
+            <div class="quantity">
+              <span class="minus">+</span>
+              <span>1</span>
+              <span class="plus">-</span>
+            </div>
+
+            <div class="image">
+              <img src="content_img/hr.jpeg" alt=" " />
+            </div>
+            <div class="name">NAME</div>
+            <div class="totalprice">Rs. 150/-</div>
+          </div>
+        <!--</div> -->
+        <div class="btn">
+          <button class="total">Total</button>
+          <button class="checkOut">Check Out</button>
+        </div>
+      </div>
+    <div> 
+
+    <script src="app.js"></script>
   </body>
 </html>
